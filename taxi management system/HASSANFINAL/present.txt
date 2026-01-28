@@ -1,0 +1,45 @@
+//english
+
+Good [morning/afternoon] everyone,
+I am excited to present our **Taxi Service Management System**, a user-friendly desktop application built with Python and Tkinter. This system is designed to make managing taxi services easier and more efficient by focusing on three user roles: **Customer**, **Driver**, and **Admin**. Let me explain how it works.
+1. **Customer Portal**:
+Customers can register themselves by providing their details, like name, phone number, and address. Once registered, they can book taxis by entering the pickup and drop-off locations, travel date, and time. They can also view their bookings and see which driver has been assigned to them or if their request is still pending.
+2. **Driver Portal**:
+Drivers can register with their name, vehicle number, and contact details. Once registered, they can view all trips assigned to them. This makes it easier for drivers to stay updated on their bookings and improve communication.
+3. **Admin Dashboard**:
+The admin has full control over the system. They can view and manage all customers, drivers, and bookings. If a booking doesn’t have an assigned driver, the admin can quickly allocate one using the Assign Driver feature. The system also shows key analytics such as the number of customers, drivers, and total bookings, helping admins keep everything organized at a glance.
+
+**Key Features**:
+- The app uses separate files to store customer, driver, and booking data, ensuring proper organization.
+- Easy-to-use design with clearly labeled buttons and simple forms for input.
+- Strong error handling ensures smooth operation, with proper messages, like if a file is missing or incorrect credentials are entered.
+
+This system is highly practical and lays the foundation for more advanced taxi service solutions. It simplifies the entire process – customers can book easily, drivers know their schedules, and admins can manage everything efficiently.
+Thank you for your attention! I’d be happy to take your questions or give a quick demo.
+
+
+// roman English
+
+Assalam-o-Alaikum aur sab ko khushamadeed,
+Aaj main aapke saamne apna project **Taxi Service Management System** paish karne ja raha hoon. Ye ek user-friendly desktop application hai jo Python aur Tkinter ke zariye banaya gaya hai. Iska maqsad taxi services ko easy aur efficient banana hai, aur isme teen roles hain: **Customer**, **Driver**, aur **Admin**. Chaliye, main aapko inke features ke baare me batata hoon.
+1. **Customer Portal**:
+    - Customers apne details, jaise name, phone number aur address dekar register kar sakte hain.
+    - Uske baad wo apni taxi book kar sakte hain by adding pickup aur drop-off locations, date aur time.
+    - Wo apni bookings bhi dekh sakte hain, assigned driver ka status check kar sakte hain aur pending bookings ki details check kar sakte hain.
+
+2. **Driver Portal**:
+    - Drivers apna name, vehicle number aur contact details add karke register karte hain.
+    - Uske baad wo apne assigned trips dekh sakte hain. Ye process unke liye bohot simple aur convenient hai.
+
+3. **Admin Dashboard**:
+    - Admin ke paas system ka full control hota hai. Wo sab customers, drivers aur bookings ko dekh aur manage kar sakte hain.
+    - Admin koi bhi pending booking ke liye driver assign kar sakte hain.
+    - Analytics bhi show hoti hain, jaise total customers, drivers aur bookings ka data, jo management ke liye helpful hai.
+
+**Key Features**:
+- Data ko alag-alag files me save kiya jata hai, jo system ko organized banata hai.
+- Design simple aur easy-to-use hai, clear buttons aur simple forms ke saath.
+- Strong error handling ki madad se users ko proper messages milte hain agar file na mile ya credentials galat hoon.
+
+Short me, ye duniya ki kisi bhi taxi company ke liye ek bohot useful aur reliable foundation system hai. Ye process ko simple, efficient aur organized banata hai.
+Shukriya! Agar aapke sawalat hain ya demo dekhna chahein to zarur batayen.

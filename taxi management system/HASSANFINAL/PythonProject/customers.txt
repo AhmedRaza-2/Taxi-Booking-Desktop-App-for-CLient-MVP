@@ -1,0 +1,6 @@
+1234567890,John Doe,Karachi,johndoe@example.com
+0987654321,Sara Khan,Islamabad,sarakhan@example.com
+1122334455,Ali Rehman,Lahore,alirehman@example.com
+6677889900,Farah Malik,Rawalpindi,farahmalik@example.com
+2233445566,Ahmed Raza,Karachi,ahmedraza@example.com
+3344556677,Ayesha Tariq,Peshawar,ayeshtariq@example.com
